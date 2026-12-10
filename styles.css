@@ -446,6 +446,22 @@ select:focus-visible, textarea:focus-visible {
 /* ---------- motion ---------- */
 /* Content is never hidden pending JavaScript: no reveal gating anywhere.
    Motion is confined to hover and focus micro-transitions above. */
+/* Animated concept drawings: when a drawing figure is prepared by the
+   script, its lines start undrawn and draw themselves in as the figure
+   arrives on screen. Without the script, or with reduced motion, every
+   drawing simply shows complete, exactly as before. Dashed dimension
+   lines get their dash pattern back once the draw finishes. */
+figure.oxi-prep svg path, figure.oxi-prep svg rect, figure.oxi-prep svg circle,
+figure.oxi-prep svg line, figure.oxi-prep svg polyline {
+  stroke-dasharray: 1; stroke-dashoffset: 1;
+}
+figure.oxi-prep svg .oxi-dot { opacity: 0; }
+figure.oxi-in svg path, figure.oxi-in svg rect, figure.oxi-in svg circle,
+figure.oxi-in svg line, figure.oxi-in svg polyline {
+  transition: stroke-dashoffset 1.3s ease, opacity 0.5s ease;
+  stroke-dashoffset: 0;
+}
+figure.oxi-in svg .oxi-dot { opacity: 1; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
