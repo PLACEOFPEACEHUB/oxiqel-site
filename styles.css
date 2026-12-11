@@ -16,6 +16,7 @@
   --line-soft: rgba(154, 167, 189, 0.14);
   --grid: rgba(96, 130, 190, 0.09);
   --blue: #3b82f6;
+  --blue-strong: #2563eb;
   --blue-soft: #8ab4ff;
   --ice: #e8ecf3;
   --body: #c6d0e0;
@@ -153,11 +154,11 @@ section.block.tight { padding: 56px 0; }
 
 .cta {
   display: inline-flex; align-items: center; gap: 10px;
-  background: var(--blue); color: #ffffff; padding: 15px 30px; border-radius: 4px;
+  background: var(--blue-strong); color: #ffffff; padding: 15px 30px; border-radius: 4px;
   text-decoration: none; font-weight: 700; font-size: 16px; letter-spacing: 0.01em;
   transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
 }
-.cta:hover { background: #2f6fe0; transform: translateY(-1px); }
+.cta:hover { background: #1d4ed8; transform: translateY(-1px); }
 .cta .arr { transition: transform 0.18s ease; }
 .cta:hover .arr { transform: translateX(3px); }
 .cta.alt { background: transparent; border: 1px solid var(--ice); color: var(--ice); }
@@ -344,11 +345,11 @@ section.block.tight { padding: 56px 0; }
 .config select:hover { border-color: #35497a; }
 .config .actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
 button.primary {
-  background: var(--blue); color: #ffffff; border: none; padding: 15px 30px;
+  background: var(--blue-strong); color: #ffffff; border: none; padding: 15px 30px;
   border-radius: 4px; font-size: 16px; font-weight: 700; cursor: pointer;
   font-family: inherit; transition: background 0.18s ease, transform 0.18s ease;
 }
-button.primary:hover { background: #2f6fe0; transform: translateY(-1px); }
+button.primary:hover { background: #1d4ed8; transform: translateY(-1px); }
 button.locked {
   background: #232c42; color: #93a1ba; border: 1px dashed #46536e; padding: 15px 30px;
   border-radius: 4px; font-size: 16px; font-weight: 700; cursor: not-allowed; font-family: inherit;
@@ -397,12 +398,12 @@ form.contact input, form.contact select, form.contact textarea {
 }
 form.contact input:hover, form.contact select:hover, form.contact textarea:hover { border-color: #35497a; }
 form.contact button {
-  margin-top: 26px; background: var(--blue); color: #ffffff; border: none;
+  margin-top: 26px; background: var(--blue-strong); color: #ffffff; border: none;
   padding: 15px 32px; border-radius: 4px; font-size: 16px; font-weight: 700;
   cursor: pointer; font-family: inherit;
   transition: background 0.18s ease, transform 0.18s ease;
 }
-form.contact button:hover { background: #2f6fe0; transform: translateY(-1px); }
+form.contact button:hover { background: #1d4ed8; transform: translateY(-1px); }
 
 .signup {
   background: linear-gradient(160deg, #131b2e, var(--panel-2));
@@ -417,11 +418,11 @@ form.signup input {
 }
 form.signup input:hover { border-color: #35497a; }
 form.signup button {
-  background: var(--blue); color: #ffffff; border: none; padding: 14px 28px;
+  background: var(--blue-strong); color: #ffffff; border: none; padding: 14px 28px;
   border-radius: 4px; font-size: 16px; font-weight: 700; cursor: pointer; font-family: inherit;
   transition: background 0.18s ease, transform 0.18s ease;
 }
-form.signup button:hover { background: #2f6fe0; transform: translateY(-1px); }
+form.signup button:hover { background: #1d4ed8; transform: translateY(-1px); }
 .signup .fineprint { font-size: 13.5px; margin-top: 16px; }
 
 /* ---------- footer ---------- */
