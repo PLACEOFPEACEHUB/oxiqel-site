@@ -521,3 +521,11 @@ figure.oxi-in svg .oxi-dot { opacity: 1; }
   .product .phead .chip { margin-left: 0; }
   footer.site .giant { font-size: 19vw; }
 }
+
+/* Pass 4 polish: product index + typographic rhythm on products page */
+.pindex { display:flex; flex-wrap:wrap; gap:10px 22px; margin-top:34px; padding:14px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.pindex a { font-family:var(--mono); font-size:13px; letter-spacing:0.08em; color:var(--blue-soft); text-decoration:none; }
+.pindex a:hover, .pindex a:focus-visible { color:var(--body); text-decoration:underline; }
+.product { scroll-margin-top:24px; }
+.product h2 { letter-spacing:-0.01em; line-height:1.15; }
+.specs .srow { padding:12px 0; }
