@@ -197,6 +197,21 @@ section.block.tight { padding: 56px 0; }
   color: var(--muted); margin-top: 14px;
 }
 
+/* hero constellation: six devices composed around the one account mark */
+.heroscene {
+  margin-top: 44px; border: 1px solid var(--line); border-radius: 10px;
+  background: linear-gradient(180deg, var(--panel-2), rgba(13, 18, 32, 0.55));
+  padding: 26px 18px 18px; text-align: center;
+}
+.heroscene svg { width: 100%; height: auto; display: block; }
+.heroscene .figcap { text-align: left; }
+.scenelabel {
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.16em;
+  fill: var(--muted); text-anchor: middle; stroke: none;
+}
+.scenelabel.strong { fill: var(--ice); font-weight: 700; font-size: 12.5px; }
+.scenelabel.amber { fill: var(--amber); font-weight: 700; }
+
 /* ---------- product index (home) ---------- */
 .idx { margin-top: 40px; border-bottom: 1px solid var(--line); }
 .idxrow {
