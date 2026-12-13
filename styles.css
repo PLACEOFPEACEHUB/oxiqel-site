@@ -431,7 +431,7 @@ footer.site {
   color: var(--muted); padding: 58px 0 0; margin-top: 24px; font-size: 14.5px;
   overflow: hidden;
 }
-footer.site .wordmark { font-size: 21px; }
+footer.site .wordmark { font-size: 21px; min-height: 24px; }
 footer.site p { margin-top: 12px; max-width: 840px; line-height: 1.65; }
 footer.site a { color: var(--blue-soft); }
 nav.foot { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
@@ -525,7 +525,7 @@ figure.oxi-in svg .oxi-dot { opacity: 1; }
 
 /* Pass 4 polish: product index + typographic rhythm on products page */
 .pindex { display:flex; flex-wrap:wrap; gap:10px 22px; margin-top:34px; padding:14px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
-.pindex a { font-family:var(--mono); font-size:13px; letter-spacing:0.08em; color:var(--blue-soft); text-decoration:none; }
+.pindex a { font-family:var(--mono); font-size:13px; letter-spacing:0.08em; color:var(--blue-soft); text-decoration:none; display:inline-block; padding:3px 0; }
 .pindex a:hover, .pindex a:focus-visible { color:var(--body); text-decoration:underline; }
 .product { scroll-margin-top:24px; }
 .product h2 { letter-spacing:-0.01em; line-height:1.15; }
