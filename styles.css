@@ -519,10 +519,6 @@ figure.oxi-in svg .oxi-dot { opacity: 1; }
   form.signup button, form.contact button { width: 100%; }
   .config .actions button { width: 100%; }
   .product { padding-top: 44px; }
-  /* D1 (UX3): mobile header is 149px tall (nav wraps to two rows); anchored
-     targets must clear it. Desktop keeps its existing 24px margin, which
-     already clears the 67px desktop header. */
-  .product, #launch-list { scroll-margin-top: 160px; }
   .product .phead .chip { margin-left: 0; }
   footer.site .giant { font-size: 19vw; }
 }
@@ -534,3 +530,12 @@ figure.oxi-in svg .oxi-dot { opacity: 1; }
 .product { scroll-margin-top:24px; }
 .product h2 { letter-spacing:-0.01em; line-height:1.15; }
 .specs .srow { padding:12px 0; }
+
+/* D1 (UX3 fix, Pass 24): mobile header is 149px tall (nav wraps to two rows);
+   anchored targets must clear it on mobile. Placed after the Pass 4 polish
+   block because that block's `.product { scroll-margin-top:24px }` would
+   otherwise win the cascade at equal specificity. Desktop keeps 24px, which
+   already clears the 67px desktop header. */
+@media (max-width: 720px) {
+  .product, #launch-list { scroll-margin-top: 160px; }
+}
