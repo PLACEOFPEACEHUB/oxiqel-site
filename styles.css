@@ -297,7 +297,7 @@ section.block.tight { padding: 56px 0; }
   color: var(--ice); line-height: 1.15;
 }
 .product .phead .chip { margin-left: auto; }
-.product p { color: var(--muted); font-size: 16.5px; max-width: 860px; margin-top: 16px; line-height: 1.66; }
+.product p { color: var(--muted); font-size: 16.5px; max-width: 70ch; margin-top: 16px; line-height: 1.66; }
 .product p strong { color: var(--body); }
 
 .fig {
@@ -381,7 +381,7 @@ button.locked {
   font-size: 22px; font-weight: 750; letter-spacing: -0.015em; color: var(--ice);
   margin-top: 46px; padding-top: 30px; border-top: 1px solid var(--line-soft);
 }
-.policy p { color: var(--muted); font-size: 16px; max-width: 880px; margin-top: 11px; line-height: 1.68; }
+.policy p { color: var(--muted); font-size: 16px; max-width: 70ch; margin-top: 11px; line-height: 1.68; }
 .policy .note { margin-top: 6px; }
 
 /* ---------- forms ---------- */
@@ -519,6 +519,10 @@ figure.oxi-in svg .oxi-dot { opacity: 1; }
   form.signup button, form.contact button { width: 100%; }
   .config .actions button { width: 100%; }
   .product { padding-top: 44px; }
+  /* D1 (UX3): mobile header is 149px tall (nav wraps to two rows); anchored
+     targets must clear it. Desktop keeps its existing 24px margin, which
+     already clears the 67px desktop header. */
+  .product, #launch-list { scroll-margin-top: 160px; }
   .product .phead .chip { margin-left: 0; }
   footer.site .giant { font-size: 19vw; }
 }
