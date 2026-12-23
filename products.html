@@ -279,7 +279,7 @@
     <p class="lede">The configurator below is the working prototype of the OXIQEL DIRECT order flow. It records a configuration and shows the order rules honestly: no price exists until a verified manufacturer quotation does, and checkout is locked until manufacturing, payments, legal and support are all verified end to end.</p>
     <div class="config">
       <label for="model">Model</label>
-      <select id="model" onchange="syncStorage()">
+      <select id="model">
         <option value="OXIQEL ONE (home console)">OXIQEL ONE (home console)</option>
         <option value="OXIQEL GO (handheld)">OXIQEL GO (handheld)</option>
         <option value="OXIQEL VISION (VR headset)">OXIQEL VISION (VR headset)</option>
@@ -310,7 +310,7 @@
         <option>United Kingdom / European Union</option>
       </select>
       <div class="actions">
-        <button class="primary" type="button" onclick="quote()">Review this configuration</button>
+        <button class="primary" type="button" id="quote-btn">Review this configuration</button>
         <button class="locked" type="button" disabled title="Checkout is locked until manufacturing, payments, legal and support are verified">Checkout: LOCKED (not live)</button>
       </div>
       <div id="summary" role="status" aria-live="polite">Choose a configuration and review it. No payment will be taken. Production lead times are shown only from verified manufacturer data. Current state: NOT YET QUOTED.</div>
@@ -338,27 +338,7 @@
   </div>
 </footer>
 
-<script>
-function syncStorage(){
-  var isOne=document.getElementById('model').value==='OXIQEL ONE (home console)';
-  var storage=document.getElementById('storage');
-  var opt=document.getElementById('storage-4tb');
-  opt.disabled=!isOne;
-  if(!isOne && storage.value===opt.value){ storage.value='2 TB'; }
-}
-syncStorage();
-function quote(){
-  syncStorage();
-  var m=document.getElementById('model').value;
-  var s=document.getElementById('storage').value;
-  var p=document.getElementById('pads').value;
-  var w=document.getElementById('warranty').value;
-  var d=document.getElementById('ship').value;
-  document.getElementById('summary').textContent=
-  'CONFIGURATION RECORDED (prototype only)\nModel: '+m+'\nStorage: '+s+'\nControllers: '+p+'\nWarranty: '+w+'\nDestination: '+d+
-  '\nPrice: NOT SET. No verified manufacturer quotation exists yet, so no total can be shown honestly.\nProduction estimate: PENDING MANUFACTURER QUOTE.\nCheckout is locked. This is not an offer to sell.';
-}
-</script>
+<script src="products.js"></script>
 
 <script>
 (function () {
