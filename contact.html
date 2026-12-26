@@ -48,8 +48,11 @@
   <div class="wrap">
     <p class="kicker">Contact · Written first</p>
     <h1 class="title">Contact</h1>
-    <p class="lede">OXIQEL works in writing. Choose a topic and send the form; it opens in your email app, addressed to us, with your message ready to send. You can also write to us directly at <a href="mailto:placeofpeacellc56@gmail.com">placeofpeacellc56@gmail.com</a>.</p>
-    <form class="contact" method="post" action="#">
+    <p class="lede">OXIQEL works in writing. Choose a topic, send the form, and your message comes straight to us. You can also write to us directly at <a href="mailto:placeofpeacellc56@gmail.com">placeofpeacellc56@gmail.com</a>.</p>
+    <form class="contact" method="post" action="https://formsubmit.co/placeofpeacellc56@gmail.com">
+      <input type="hidden" name="_subject" value="OXIQEL contact">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://oxiqel.com/contact.html">
       <label for="topic">Topic</label>
       <select id="topic" name="topic">
         <option>General question</option>
@@ -64,7 +67,7 @@
       <input id="email" name="email" type="email" autocomplete="email" required>
       <label for="message">Message</label>
       <textarea id="message" name="message" rows="6" required></textarea>
-      <button type="submit">Open in my email app</button>
+      <button type="submit">Send message</button>
     </form>
     <div class="note">Manufacturers: written requests for quotation for the console, handheld, controller and display programs were issued on 16 November 2026 and replies are tracked against the engineering gates in our research record. If you are replying to one, the manufacturing topic above reaches the same desk.</div>
   </div>
@@ -88,17 +91,5 @@
     <div class="giant" aria-hidden="true">OXIQEL</div>
   </div>
 </footer>
-
-<script>
-document.querySelector('form.contact').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var t = document.getElementById('topic').value;
-  var n = document.getElementById('name').value.trim();
-  var em = document.getElementById('email').value.trim();
-  var msg = document.getElementById('message').value.trim();
-  var body = 'Name: ' + n + '\nEmail: ' + em + '\nTopic: ' + t + '\n\n' + msg;
-  window.location.href = 'mailto:placeofpeacellc56@gmail.com?subject=' + encodeURIComponent('OXIQEL contact: ' + t) + '&body=' + encodeURIComponent(body);
-});
-</script>
 </body>
 </html>
